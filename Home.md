@@ -1,14 +1,21 @@
 Welcome to the Algorithms wiki!
 
-Combinatorial algorithms[edit]\n
-Further information: Combinatorics
+Combinatorial algorithms[edit]
+
 General combinatorial algorithms[edit]
+
 Brent's algorithm: finds a cycle in function value iterations using only two iterators
+
 Floyd's cycle-finding algorithm: finds a cycle in function value iterations
+
 Gale–Shapley algorithm: solves the stable marriage problem
+
 Pseudorandom number generators (uniformly distributed):
+
 Blum Blum Shub
+
 Lagged Fibonacci generator
+
 Linear congruential generator
 Mersenne twister
 Graph algorithms[edit]
