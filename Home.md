@@ -1,6 +1,6 @@
 Welcome to the Algorithms wiki!
 
-Combinatorial algorithms[edit]
+Combinatorial algorithms[edit]\n
 Further information: Combinatorics
 General combinatorial algorithms[edit]
 Brent's algorithm: finds a cycle in function value iterations using only two iterators
