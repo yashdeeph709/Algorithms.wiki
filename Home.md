@@ -1,3 +1,6 @@
+###Segment Tree 
+###Base64 Encoding
+
 Combinatorial algorithms[edit]
 Further information: Combinatorics
  - General combinatorial algorithms[edit]
